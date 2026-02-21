@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homixo Ice Facial Masterclass | 52 Scientific Recipes & Challenges</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #0891b2;
+            --soft-blue: #f0f9ff;
+            --soft-mint: #f0fdf4;
+            --soft-rose: #fff1f2;
+            --gold: #ca8a04;
+            --white: #ffffff;
+            --text-muted: #64748b;
+            --border: #f1f5f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            color: var(--primary);
+            background: #fdfdfd;
+            line-height: 1.4;
+        }
+
+        @media print {
+            @page {
+                size: A4;
+                margin: 0;
+            }
+
+            body {
+                background: white;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .no-print {
+                display: none;
+            }
+
+            .page-break {
+                page-break-before: always;
+            }
+        }
+
+        .container {
+            width: 210mm;
+            margin: 0 auto;
+        }
+
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            background: white;
+            padding: 20mm;
+            position: relative;
+            box-shadow: 0 0 40px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+            page-break-after: always;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #f8fafc;
+            overflow: hidden;
+        }
+
+        /* MOBILE OPTIMIZATION */
+        @media (max-width: 600px) {
+            .container {
+                width: 100%;
+                padding: 10px;
+            }
+
+            .page {
+                width: 100%;
+                min-height: auto;
+                height: auto;
+                padding: 15mm 10mm;
+                margin-bottom: 15px;
+                box-shadow: none;
+                border: 1px solid #eee;
+            }
+
+            .cover-title {
+                font-size: 2.5rem;
+            }
+
+            .recipe-body {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .recipe-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Save Button */
+        .save-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--accent);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            font-weight: 800;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(8, 145, 178, 0.4);
+            z-index: 9999;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+        }
+
+        @media print {
+            .save-btn {
+                display: none;
+            }
+
+            .page {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+            }
+        }
+
+        /* PREMIUM COVER PAGE */
+        .cover {
+            background-color: var(--soft-blue);
+            background-image:
+                radial-gradient(at 0% 0%, hsla(190, 80%, 95%, 1) 0, transparent 50%),
+                radial-gradient(at 100% 100%, hsla(150, 80%, 95%, 1) 0, transparent 50%);
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .cover-brand {
+            font-size: 1.2rem;
+            letter-spacing: 0.8rem;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 2rem;
+        }
+
+        .cover-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 8vw, 5.5rem);
+            line-height: 1;
+            margin: 20px 0;
+            color: var(--primary);
+        }
+
+        .cover-tagline {
+            font-size: 1.4rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            color: var(--text-muted);
+            max-width: 500px;
+        }
+
+        /* REWARD BOXES */
+        .reward-banner {
+            background: #fefce8;
+            border: 2px solid #facc15;
+            border-radius: 40px;
+            padding: 40px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .reward-banner h3 {
+            color: #854d0e;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .coupon-badge {
+            display: inline-block;
+            background: #854d0e;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: 800;
+            margin-top: 20px;
+            font-size: 1.1rem;
+        }
+
+        /* DECORATIVE ELEMENTS */
+        .page-num {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            color: #cbd5e1;
+        }
+
+        .brand-watermark {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 4px;
+            color: #f1f5f9;
+        }
+
+        /* SAFETY & HEADER */
+        .section-header {
+            margin-bottom: 40px;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--primary);
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 60px;
+            height: 5px;
+            background: var(--accent);
+            border-radius: 10px;
+        }
+
+        .protocol-box {
+            background: var(--soft-blue);
+            padding: 35px;
+            border-radius: 32px;
+            border: 1px solid #e0f2fe;
+            margin-bottom: 30px;
+        }
+
+        .protocol-box h3 {
+            margin-bottom: 15px;
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* RECIPE CARDS (2 PER PAGE) */
+        .recipe-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            flex-grow: 1;
+        }
+
+        .recipe-card {
+            background: #ffffff;
+            border: 1px solid #f1f5f9;
+            border-radius: 40px;
+            padding: 40px;
+            height: 110mm;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.01);
+            position: relative;
+        }
+
+        .recipe-card::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: var(--soft-blue);
+            border-radius: 50%;
+            opacity: 0.5;
+            z-index: 0;
+        }
+
+        .recipe-num {
+            background: var(--primary);
+            color: white;
+            padding: 4px 16px;
+            border-radius: 12px;
+            font-weight: 800;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .recipe-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+            position: relative;
+            z-index: 1;
+        }
+
+        .recipe-meta {
+            display: flex;
+            gap: 20px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            color: var(--accent);
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .recipe-body {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .col-title {
+            font-size: 0.8rem;
+            font-weight: 800;
+            color: #94a3b8;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .ing-item {
+            font-size: 0.95rem;
+            margin-bottom: 4px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .ing-item::before {
+            content: '•';
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .science-footer {
+            background: #fafafa;
+            padding: 20px;
+            border-radius: 20px;
+            border-left: 5px solid var(--accent);
+            margin-top: 15px;
+        }
+
+        .science-footer strong {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: var(--accent);
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .science-text {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* INTER-RECIPE CHALLENGES */
+        .mini-challenge {
+            background: var(--soft-mint);
+            border: 2px dashed #bbf7d0;
+            border-radius: 40px;
+            padding: 40px;
+            text-align: center;
+            margin: 40px 0;
+            break-inside: avoid;
+        }
+
+        .challenge-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .challenge-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #166534;
+            margin-bottom: 15px;
+        }
+
+        .challenge-reward {
+            display: inline-block;
+            background: #dcfce7;
+            color: #166534;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 0.8rem;
+            margin-top: 20px;
+        }
+
+        .instagram-handle {
+            color: var(--accent);
+            font-weight: 800;
+            font-size: 1.4rem;
+            margin-top: 20px;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- PAGE 1: COVER -->
+        <div class="page cover">
+            <div class="cover-brand">HOMIXO AURAFROST</div>
+            <h1 class="cover-title">The<br>Facial<br>Masterclass</h1>
+            <p class="cover-tagline">52 SCIENTIFIC RECIPES • 7-DAY RADIANCE CHALLENGE • RECOGNITION & REWARDS</p>
+            <div
+                style="position: absolute; bottom: 40px; font-size: 0.9rem; font-weight: 800; letter-spacing: 2px; color: var(--accent);">
+                @HOMIXOLIFESTYLE</div>
+        </div>
+
+        <!-- PAGE 2: REWARDS & REVIEW REQUEST -->
+        <div class="page">
+            <div class="section-header">
+                <h2>The AuraFrost Elite</h2>
+            </div>
+
+            <div class="reward-banner">
+                <h3>🎁 UNLOCK 70% OFF & PREMIUM ACCESS</h3>
+                <p style="color: #854d0e; font-weight: 600;">We are looking for our next "Glow Architects"!</p>
+
+                <div style="text-align: left; margin: 30px auto; max-width: 500px; font-size: 1rem; line-height: 1.8;">
+                    <p><strong>Step 1:</strong> Give a 5-Star Rating & Review on the platform where you purchased
+                        AuraFrost.</p>
+                    <p><strong>Step 2:</strong> Follow us on Instagram: <strong>@homixolifestyle</strong></p>
+                    <p><strong>Step 3:</strong> Send screenshots of both to WhatsApp: <strong>+91 94296 09789</strong>
+                    </p>
+                </div>
+
+                <div class="coupon-badge">GET 70% OFF COUPON</div>
+                <p style="margin-top: 15px; font-size: 0.85rem; color: #854d0e;">*Plus: Get early access to review our
+                    next generation of luxury tools before they launch!</p>
+            </div>
+
+            <div
+                style="background: var(--soft-blue); padding: 40px; border-radius: 40px; border: 1px solid #e0f2fe; margin-top: 30px;">
+                <h3 style="color: var(--accent); margin-bottom: 15px;">Why AuraFrost is the Gold Standard?</h3>
+                <p style="font-size: 0.95rem; line-height: 1.6;">Unlike generic ice bowls, AuraFrost is engineered with
+                    <strong>Zero-Irritation Crystals</strong> and <strong>Basal-Flow Ergonomics</strong>. It doesn't
+                    just hold ice—it optimizes the thermal shock to trigger maximum collagen production without damaging
+                    the skin barrier.
+                </p>
+            </div>
+        </div>
+
+        <!-- PAGE 2: ESSENTIAL PROTOCOLS -->
+        <div class="page">
+            <div class="section-header">
+                <h2>The Golden Protocol</h2>
+            </div>
+
+            <div class="protocol-box">
+                <h3>⚠️ SAFETY FIRST</h3>
+                <p style="font-size: 0.95rem; margin-bottom: 20px;">To achieve the best results without compromise,
+                    follow these non-negotiable rules:</p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div>
+                        <p><strong>The 10-Second Rule</strong></p>
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">Never hold ice in one spot. Glide
+                            continuously to prevent "cold burn" or crystal damage.</p>
+                    </div>
+                    <div>
+                        <p><strong>Distilled Purity</strong></p>
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">Tap water minerals can irritate open
+                            pores. Always use filtered or distilled water.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background: var(--soft-rose); padding: 35px; border-radius: 32px; border: 1px solid #ffe4e6;">
+                <h3 style="color: #e11d48;">🧴 THE "RECOVERY" MAP</h3>
+                <p style="font-size: 0.9rem; margin-bottom: 15px;">Target your specific skin concerns using our curated
+                    categories:</p>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <span
+                        style="background: white; padding: 5px 12px; border-radius: 10px; font-size: 0.75rem; font-weight: 800;">🚫
+                        BLACKHEADS</span>
+                    <span
+                        style="background: white; padding: 5px 12px; border-radius: 10px; font-size: 0.75rem; font-weight: 800;">☀️
+                        TAN REMOVAL</span>
+                    <span
+                        style="background: white; padding: 5px 12px; border-radius: 10px; font-size: 0.75rem; font-weight: 800;">👁️
+                        DARK CIRCLES</span>
+                    <span
+                        style="background: white; padding: 5px 12px; border-radius: 10px; font-size: 0.75rem; font-weight: 800;">💎
+                        PORE SHRINKING</span>
+                    <span
+                        style="background: white; padding: 5px 12px; border-radius: 10px; font-size: 0.75rem; font-weight: 800;">🛡️
+                        ACNE CONTROL</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- DYNAMIC CONTENT GENERATED BY JS -->
+        <div id="dynamic-content"></div>
+
+        <!-- FINAL PAGE: THANK YOU -->
+        <div class="page" style="text-align: center; justify-content: center;">
+            <h2 style="font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 1rem;">Welcome to the
+                Family</h2>
+            <p style="max-width: 500px; margin: 0 auto 40px; color: var(--text-muted);">Your purchase of a Homixo Ice
+                Facial Bowl is the first step toward a lifetime of skin health. We are honored to be your daily wellness
+                partner.</p>
+
+            <div style="background: var(--soft-blue); padding: 40px; border-radius: 40px; border: 1px solid #e0f2fe;">
+                <p style="font-weight: 800; font-size: 1.2rem; color: var(--accent);">STAY CONNECTED</p>
+                <p style="margin-top: 10px;">For more recipes, live tutorials, and community events.</p>
+                <div class="instagram-handle">@homixolifestyle</div>
+            </div>
+        </div>
+    </div>
+
+    <button class="save-btn" onclick="window.print()">
+        <span>📥</span> SAVE AS PDF / PRINT
+    </button>
+
+    <script>
+        const recipes = [
+            { name: "The Acne Eraser", time: "1.5 Mins", target: "Acne/Pimples", science: "Neem's Nimbidin kills P.acnes bacteria. Green tea EGCG reduces sebum (oil) production.", set: "Brew green tea, mix with 3 drops neem oil, add fresh mint and freeze.", ings: ["Green Tea", "Neem Oil", "Fresh Mint"] },
+            { name: "The Blackhead Buster", time: "2 Mins", target: "Blackheads", science: "Charcoal's porous structure traps micro-debris. Sea salt minerals soften keratin plugs.", set: "Dissolve 1/2 tsp charcoal and pinch of salt in warm water. Stir well.", ings: ["Activated Charcoal", "Sea Salt", "Warm Water"] },
+            { name: "The Pore Shrinker", time: "1 Min", target: "Large Pores", science: "Tannins in Witch Hazel cause immediate tissue contraction for a smooth finish.", set: "Mix 1 part Witch Hazel with 2 parts filtered water. Freeze with cucumber.", ings: ["Witch Hazel", "Filtered Water", "Cucumber"] },
+            { name: "The Tan Eraser", time: "2.5 Mins", target: "Sun Damage", science: "Lycopene repairs UV damage. Lemon citric acid naturally peels tanned surfaces.", set: "Juice 1 firm tomato. Add 5 drops lemon. Stir and freeze immediately.", ings: ["Tomato Juice", "Lemon Juice"] },
+            { name: "Saffron Radiance", time: "2 Mins", target: "Dullness", science: "Crocin improves micro-circulation, bringing oxygen to the skin's top layer.", set: "Soak 5 saffron strands in warm milk for 2 hours. Cool and freeze.", ings: ["Saffron", "Raw Milk"] },
+            { name: "Potato Brightener", time: "3 Mins", target: "Pigmentation", science: "Catecholase enzymes inhibit melanin production in hyper-pigmented areas.", set: "Extract juice from 1 raw potato. Mix with equal parts water and freeze.", ings: ["Potato Juice", "Filtered Water"] },
+            { name: "Vitamin C Shock", time: "1 Min", target: "Instant Glow", science: "Ascorbic acid promotes instant radiance and cellular energy.", set: "Fresh orange juice (strained) mixed with water. Add orange zest.", ings: ["Orange Juice", "Zest", "Water"] },
+            { name: "The Jawline Sculptor", time: "3 Mins", target: "Sagging Skin", science: "Concentrated caffeine triggers lipolysis and temporary surface tightening.", set: "Double shot strong coffee. Add pinch of cinnamon for heat-cold therapy.", ings: ["Strong Coffee", "Cinnamon"] },
+            { name: "Hibiscus Botox", time: "2 Mins", target: "Fine Lines", science: "Hibiscus inhibits elastase, the enzyme responsible for breaking down collagen.", set: "Brew hibiscus tea. Cool. Freeze with hibiscus petals for aesthetics.", ings: ["Hibiscus Tea", "Petals"] },
+            { name: "Aloe Soother", time: "3 Mins", target: "Sunburn/Heat", science: "Aloin reduces skin temperature by 4 degrees and halts inflammatory cytokines.", set: "Pure aloe gel mixed with cucumber water. Freeze in layers.", ings: ["Aloe Vera Gel", "Cucumber Water"] },
+
+            // CHALLENGE 1 INJECTED HERE
+
+            { name: "The Dark Circle Killer", time: "2 Mins", target: "Eye Bags", science: "Caffeine constricts blood vessels while tea bioflavonoids drain fluid.", set: "Saturate warm water with black tea. Add 2 drops almond oil.", ings: ["Black Tea", "Almond Oil"] },
+            { name: "Turmeric Glow-Up", time: "1 Min", target: "Dullness", science: "Curcumin is a natural phosphodiesterase inhibitor that brightens skin.", set: "Pinch of wild turmeric in water. Add coconut milk for a creamy set.", ings: ["Wild Turmeric", "Coconut Milk"] },
+            { name: "Charcoal Detox 2.0", time: "2 Mins", target: "Pollution", science: "Magnetizes carbon-based pollution particles from deep within pores.", set: "Active charcoal powder mixed with aloe juice and freeze.", ings: ["Charcoal", "Aloe Juice"] },
+            { name: "Honey Hydration", time: "1.5 Mins", target: "Dry Skin", science: "Honey is a natural humectant that pulls moisture from the air into skin.", set: "Mix raw honey into lukewarm water until dissolved. Cool and freeze.", ings: ["Raw Honey", "Filtered Water"] },
+            { name: "Papaya Peel", time: "1.5 Mins", target: "Dead Skin", science: "Papain enzyme dissolves the 'glue' holding dry skin flakes on the surface.", set: "Strain fresh papaya pulp. Add lemon juice and freeze.", ings: ["Papaya Juice", "Lemon Juice"] },
+            { name: "Rice Water Glass", time: "2 Mins", target: "Texture", science: "Inositol promotes cell longevity and creates a porcelain-smooth finish.", set: "Ferment rice water for 12 hours before freezing. Add rose water.", ings: ["Rice Water", "Rose Water"] },
+            { name: "Minty Fresh Blast", time: "1 Min", target: "Tiredness", science: "Menthol triggers cold receptors to wake up the facial nerves instantly.", set: "Strong mint leaf infusion. Freeze with whole leaves inside.", ings: ["Fresh Mint Leaves"] },
+            { name: "Rose Oil Luxury", time: "2.5 Mins", target: "Fine Lines", science: "Rose oil stimulates keratinocyte activity for a refined skin surface.", set: "1 drop Rose essential oil in distilled water. Freeze with petals.", ings: ["Rose Oil", "Distilled Water"] },
+            { name: "Ginger Burner", time: "1 Min", target: "Fatigue", science: "Gingerol increases blood velocity for high-speed toxin removal.", set: "Grate fresh ginger. Extract juice. Mix with water and freeze.", ings: ["Ginger Juice", "Water"] },
+            { name: "Oatmeal Calm", time: "2 Mins", target: "Sensitivity", science: "Avenanthramides in oats act as potent anti-irritants for reactive skin.", set: "Soak oats in water. Use the milky extract to freeze.", ings: ["Oatmeal Extract"] },
+
+            // CHALLENGE 2 INJECTED HERE
+
+            { name: "Sandalwood Peace", time: "2 Mins", target: "Redness", science: "Alpha-santalol is highly effective at reducing surface inflammation.", set: "Dissolve sandalwood powder in filtered water. Stir well.", ings: ["Sandalwood Powder"] },
+            { name: "Coconut Elixir", time: "3 Mins", target: "Nutrition", science: "Cytokinins in coconut water help regulate cell growth and ageing.", set: "100% Pure coconut water. Add a drop of lavender oil.", ings: ["Coconut Water", "Lavender Oil"] },
+            { name: "The Clay Mask Ice", time: "1.5 Mins", target: "Oiliness", science: "Magnesium aluminum silicate draws out deep sebum from follicles.", set: "Whisk Kaolin clay into water until milky. Freeze.", ings: ["Kaolin Clay", "Water"] },
+            { name: "Green Tea Extra", time: "2 Mins", target: "Sun Repair", science: "Polyphenols provide an extra layer of protection against photo-ageing.", set: "Double brew green tea with lemon peel. Freeze.", ings: ["Green Tea", "Lemon Peel"] },
+            { name: "Strawberry Glow", time: "1 Min", target: "Brightness", science: "Ellagic acid protects collagen and provides a slight acid peel.", set: "Puree 2 strawberries. Mix with 1 cup water. Freeze.", ings: ["Strawberry Puree", "Water"] },
+            { name: "Matcha Tighten", time: "2 Mins", target: "Puffiness", science: "Ultra-concentrated caffeine + L-theanine for skin focus and drain.", set: "Whisk matcha powder in warm water. Cool. Freeze.", ings: ["Matcha Powder"] },
+            { name: "Grape Skin Rescue", time: "1 Min", target: "Anti-Ageing", science: "Resveratrol triggers anti-ageing proteins in the skin cells.", set: "Crush red grapes. Freeze the liquid with the skins.", ings: ["Red Grapes"] },
+            { name: "Lavender Sleep", time: "2 Mins", target: "Night Care", science: "Linalool reduces cortisol on the skin surface before sleep.", set: "1 drop lavender oil in water. Add fresh buds.", ings: ["Lavender Oil", "Buds"] },
+            { name: "Walnut Oil Rebuild", time: "2 Mins", target: "Barrier", science: "Omega-3 Reinforces the skin's naturally protective lipid barrier.", set: "2 Drops walnut oil in water. Shake vigorously before freezing.", ings: ["Walnut Oil", "Water"] },
+            { name: "Watermelon Hydrate", time: "2 Mins", target: "Dull Skin", science: "Lycopene and 92% water for the ultimate hydration surge.", set: "Strain fresh watermelon juice. Add lime juice and freeze.", ings: ["Watermelon Juice", "Lime"] },
+
+            // CHALLENGE 3 INJECTED HERE
+
+            { name: "Basil Clear-Out", time: "1 Min", target: "Blemishes", science: "Eugenol acts as a natural anesthetic and anti-microbial agent.", set: "Infuse fresh basil in water. Freeze with leaves.", ings: ["Fresh Basil"] },
+            { name: "Cinnamon Heat-Cold", time: "45 Secs", target: "Circulation", science: "Cinnamaldehyde stimulates deeper blood vessels while ice cools.", set: "Pinch of cinnamon in water. Use for short duration only.", ings: ["Cinnamon Powder"] },
+            { name: "Blueberry Bomb", time: "2 Mins", target: "Antioxidant", science: "Anthocyanins fight free radicals from pollution and UV smoke.", set: "Puree blueberries with rose water and freeze.", ings: ["Blueberries", "Rose Water"] },
+            { name: "Almond Oil Nutrit", time: "2.5 Mins", target: "Dryness", science: "Vitamin E-rich oils penetrate the stratum corneum for deep soft.", set: "3 drops sweet almond oil in water. Shake well.", ings: ["Almond Oil"] },
+            { name: "Tomato Tonic", time: "2 Mins", target: "Pore Size", science: "Acidic tomato juice balances oily secretions and shrinks pores.", set: "Tomato juice + Mint leaves. Freeze.", ings: ["Tomato Juice", "Mint"] },
+            { name: "Yogurt Enzyme", time: "1 Min", target: "Smoothness", science: "Lactic acid + Probiotics for skin microbiome harmony.", set: "1 tsp yogurt mixed with 1/2 cup water. Add honey.", ings: ["Yogurt", "Honey"] },
+            { name: "Cucumber K-Vitamin", time: "3 Mins", target: "Redness", science: "Vitamin K helps strengthen blood vessel walls to hide redness.", set: "Blend cucumber. Use without straining for pulp effect.", ings: ["Cucumber Pulp"] },
+            { name: "Rosemary Focus", time: "2 Mins", target: "Mental Focus", science: "Cineole increases blood flow to the head and skin simultaneously.", set: "Rosemary infusion. Freeze with sprigs.", ings: ["Rosemary"] },
+            { name: "The Caffeine Kick", time: "2 Mins", target: "Fatigue", science: "Adenosine receptors are blocked, signaling skin to stay alert.", set: "Strong espresso mixed with coconut milk.", ings: ["Espresso", "Coconut Milk"] },
+            { name: "Apple Cider Clarity", time: "45 Secs", target: "pH Reset", science: "Restores the acid mantle to prevent bacterial breakouts.", set: "1 tsp ACV (with mother) in filtered water.", ings: ["ACV", "Water"] },
+
+            // CHALLENGE 4 INJECTED HERE
+
+            { name: "The Bridal Glow", time: "5 Mins", target: "Maximum Radiance", science: "Saffron + Milk + Honey + Rose for the ultimate skin prep.", set: "Infuse saffron in milk. Add honey and rose petals. Freeze.", ings: ["Saffron", "Milk", "Honey", "Rose Petals"] },
+            { name: "The Hangover Drain", time: "3 Mins", target: "Morning Swelling", science: "Strong coffee and salt to pull out excess edema fluid.", set: "Coffee + Sea Salt + Lemon.", ings: ["Coffee", "Salt", "Lemon"] },
+            { name: "Neem Immunity", time: "1 Min", target: "Infection", science: "Builds skin defense against environmental bacteria and fungi.", set: "Boil neem leaves. Cool the extract and freeze.", ings: ["Neem Extract"] },
+            { name: "Pomegranate Firm", time: "2 Mins", target: "Ageing", science: "Punicalagins support collagen retention and skin thickness.", set: "Fresh pom juice + Vitamin E oil.", ings: ["Pom Juice", "Vitamin E"] },
+            { name: "Mint & Lime Burst", time: "1.5 Mins", target: "Heat Relief", science: "Citrus and menthol for the ultimate cooling sensation.", set: "Lime juice + Mint leaves + Water.", ings: ["Lime", "Mint"] },
+            { name: "The Clay Detox", time: "2 Mins", target: "Sebum", science: "Bentonite clay deep-cleans the follicular pore walls.", set: "Bentonite clay whisked into rice water.", ings: ["Clay", "Rice Water"] },
+            { name: "Sandalwood Silk", time: "2.5 Mins", target: "Roughness", science: "Smooths skin texture by calming micro-inflammations.", set: "Sandalwood powder + Rose water.", ings: ["Sandalwood", "Rose Water"] },
+            { name: "The Evening Glow", time: "2 Mins", target: "Party Prep", science: "Orange and Honey for a sticky-sweet radiance.", set: "Orange juice + 1 tsp Honey.", ings: ["Orange", "Honey"] },
+            { name: "The Sleep Ritual", time: "3 Mins", target: "Relaxation", science: "Chamomile tea reduces skin heat for better melatonin release.", set: "Brew chamomile tea. Freeze.", ings: ["Chamomile Tea"] },
+            { name: "The Sport recovery", time: "4 Mins", target: "Post-Workout", science: "Peppermint oil triggers deep cooling to reduce sweat heat.", set: "2 drops peppermint oil in spring water.", ings: ["Peppermint Oil"] },
+            { name: "Calendula Repair", time: "2 Mins", target: "Healing", science: "Triterpenoids stimulate skin repair at the basal layer.", set: "Calendula infusion with petals.", ings: ["Calendula"] },
+            { name: "The Ultimate Refresh", time: "3 Mins", target: "Energy", science: "Cucumber, Mint, & Aloe for a triple-threat refresh.", set: "Cucumber juice + Aloe gel + Mint.", ings: ["Cucumber", "Aloe", "Mint"] }
+        ];
+
+        const challenges = [
+            { icon: "📸", title: "The Selfie Sprint", text: "Tag us in a story using Recipe #10. Use 'Glow Queen' in your caption.", reward: "A Shoutout on our official page!" },
+            { icon: "🧪", title: "The Ingredient Scientist", text: "Create a new recipe using something from your kitchen. Send us the results!", reward: "Chance to win a FREE Homixo Ice Bowl!" },
+            { icon: "🌅", title: "The Sunrise Challenge", text: "Use any 'Morning' recipe for 3 days straight. Post your Day 3 morning skin.", reward: "Exclusive discount on our next product!" },
+            { icon: "👸", title: "The BFF Glow", text: "Gift a Homixo experience to your friend. Post both your results.", reward: "Double entry to our 'Glow Queen' monthly prize!" }
+        ];
+
+        const content = document.getElementById('dynamic-content');
+        let currentRecipeIdx = 0;
+
+        // Generate pages
+        for (let p = 0; p < (recipes.length / 2); p++) {
+            const page = document.createElement('div');
+            page.className = 'page';
+            page.innerHTML = `<div class="brand-watermark">HOMIXO AURAFROST</div><div class="page-num">Page ${p + 3}</div>`;
+
+            const grid = document.createElement('div');
+            grid.className = 'recipe-grid';
+
+            // Add 2 recipes
+            for (let i = 0; i < 2; i++) {
+                const r = recipes[currentRecipeIdx];
+                if (!r) break;
+
+                const card = document.createElement('div');
+                card.className = 'recipe-card';
+                card.innerHTML = `
+                    <div class="recipe-num">RECIPE #${currentRecipeIdx + 1}</div>
+                    <div>
+                        <div class="recipe-meta">
+                            <span>⏱ ${r.time}</span>
+                            <span>🎯 Target: ${r.target}</span>
+                        </div>
+                        <h2 class="recipe-title">${r.name}</h2>
+                        
+                        <div class="recipe-body">
+                            <div>
+                                <div class="col-title">🛒 What you need</div>
+                                ${r.ings.map(ing => `<div class="ing-item">${ing}</div>`).join('')}
+                            </div>
+                            <div>
+                                <div class="col-title">❄️ How to set</div>
+                                <p style="font-size: 0.85rem; color: var(--text-muted);">${r.set}</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="science-footer">
+                        <strong>🔬 The Scientific Reason</strong>
+                        <div class="science-text">${r.science}</div>
+                    </div>
+                `;
+                grid.appendChild(card);
+                currentRecipeIdx++;
+            }
+
+            page.appendChild(grid);
+            content.appendChild(page);
+
+            // Inject challenge after every 10 recipes (approx every 5 recipe pages)
+            if (currentRecipeIdx % 10 === 0 && currentRecipeIdx < 50) {
+                const challengePage = document.createElement('div');
+                challengePage.className = 'page';
+                challengePage.style.justifyContent = 'center';
+                const challenge = challenges[(currentRecipeIdx / 10) - 1];
+
+                challengePage.innerHTML = `
+                    <div class="mini-challenge">
+                        <div class="challenge-icon">${challenge.icon}</div>
+                        <h2 class="challenge-title">${challenge.title}</h2>
+                        <p style="margin-bottom: 20px;">${challenge.text}</p>
+                        <div style="font-weight: 800; color: var(--accent);">Mention us at @homixolifestyle</div>
+                        <div class="challenge-reward">🎁 REWARD: ${challenge.reward}</div>
+                    </div>
+                `;
+                content.appendChild(challengePage);
+            }
+        }
+    </script>
+</body>
+
+</html>

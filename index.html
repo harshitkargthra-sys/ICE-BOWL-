@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homixo AuraFrost | Discover the Scientific Ice Facial Ritual</title>
+    <!-- Premium Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #0891b2;
+            --accent-light: #ecfeff;
+            --bg: #f8fafc;
+            --white: #ffffff;
+            --text-muted: #64748b;
+            --glass: rgba(255, 255, 255, 0.82);
+            --radius-main: 24px;
+            --radius-btn: 14px;
+            --gold-bg: #fefce8;
+            --gold-text: #854d0e;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--bg);
+            color: var(--primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+
+        /* Premium Hero Section */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, #ffffff 0%, #e0f2fe 100%);
+            padding: 60px 20px 120px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .logo {
+            font-weight: 800;
+            letter-spacing: 0.5rem;
+            font-size: 1.1rem;
+            color: var(--accent);
+            margin-bottom: 2.5rem;
+            text-transform: uppercase;
+            display: block;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            text-align: left;
+            gap: 50px;
+        }
+
+        .hero-text h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            line-height: 1.1;
+            margin-bottom: 1.2rem;
+            color: var(--primary);
+        }
+
+        .hero-text p {
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            max-width: 500px;
+        }
+
+        .product-preview {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .product-image {
+            width: 100%;
+            max-width: 550px;
+            border-radius: 40px;
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.12);
+            transition: 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 10px solid white;
+        }
+
+        .product-image:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Form Container - Overlapping the Hero */
+        .form-wrapper {
+            max-width: 580px;
+            margin: -80px auto 60px;
+            padding: 0 15px;
+            position: relative;
+            z-index: 20;
+        }
+
+        .form-container {
+            background: var(--white);
+            padding: clamp(30px, 8vw, 55px);
+            border-radius: var(--radius-main);
+            box-shadow: 0 25px 65px -12px rgba(0, 0, 0, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+        }
+
+        .vip-reward-banner {
+            background: var(--gold-bg);
+            border: 2px dashed #facc15;
+            padding: 20px;
+            border-radius: 18px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .vip-tag {
+            background: #facc15;
+            color: var(--gold-text);
+            padding: 4px 12px;
+            border-radius: 8px;
+            font-size: 0.7rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .vip-reward-banner p {
+            font-size: 0.9rem;
+            color: var(--gold-text);
+            font-weight: 600;
+            margin: 0 !important;
+        }
+
+        .form-container h3 {
+            font-size: clamp(1.8rem, 4vw, 2.4rem);
+            margin-bottom: 0.8rem;
+            color: var(--primary);
+        }
+
+        .form-container p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .input-group {
+            margin-bottom: 1.4rem;
+            text-align: left;
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 0.7rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08rem;
+            margin-bottom: 8px;
+            color: var(--accent);
+            padding-left: 4px;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 18px;
+            background: #f8fafc;
+            border: 2px solid transparent;
+            border-radius: var(--radius-btn);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: 0.3s;
+            appearance: none;
+        }
+
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: var(--accent);
+            background: var(--white);
+            box-shadow: 0 0 0 4px var(--accent-light);
+        }
+
+        select {
+            cursor: pointer;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%230891b2' stroke-width='3'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 20px center;
+            background-size: 18px;
+        }
+
+        .btn {
+            background: var(--accent);
+            color: var(--white);
+            border: none;
+            padding: 20px 30px;
+            min-height: 65px;
+            width: 100%;
+            border-radius: var(--radius-btn);
+            font-weight: 800;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 15px 30px -8px rgba(8, 145, 178, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            background: #0e7490;
+            box-shadow: 0 20px 40px -10px rgba(8, 145, 178, 0.5);
+        }
+
+        /* The Ritual Section */
+        .ritual-section {
+            padding: 100px 20px;
+            background: white;
+            text-align: center;
+        }
+
+        .ritual-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 60px auto 0;
+        }
+
+        .ritual-step {
+            padding: 30px;
+            position: relative;
+        }
+
+        .step-num {
+            font-size: 6rem;
+            font-weight: 800;
+            color: var(--accent);
+            opacity: 0.08;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            line-height: 1;
+        }
+
+        .ritual-step h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .ritual-step p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* Science Deep Dive Section */
+        .science-deep-dive {
+            padding: 100px 20px;
+            background: linear-gradient(135deg, white 0%, #f0f9ff 100%);
+        }
+
+        .science-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .science-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .science-text p {
+            margin-bottom: 20px;
+            color: var(--text-muted);
+        }
+
+        .science-image-box {
+            background: var(--accent);
+            border-radius: 40px;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 800;
+            text-align: center;
+            padding: 40px;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 28px;
+            text-align: center;
+            border: 1px solid #f1f5f9;
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: var(--accent);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.03);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .card p {
+            font-size: 1rem;
+            color: var(--text-muted);
+        }
+
+        /* Infinite Review Slider */
+        .testimonials {
+            padding: 80px 0;
+            background: #f1f5f9;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .testimonials h2 {
+            margin-bottom: 50px;
+            text-align: center;
+            font-size: 2.8rem;
+        }
+
+        .slider {
+            display: flex;
+            width: calc(320px * 20);
+            /* Accommodate 10 cards * 2 for loop */
+            animation: scroll 40s linear infinite;
+            gap: 20px;
+            padding: 20px 0;
+        }
+
+        .testimonial-card {
+            width: 320px;
+            flex-shrink: 0;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            text-align: left;
+            border: 1px solid #e2e8f0;
+        }
+
+        .stars {
+            color: #facc15;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .testimonial-card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            height: 80px;
+            overflow: hidden;
+        }
+
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .reviewer-info div h4 {
+            font-size: 1rem;
+            color: var(--primary);
+            margin: 0;
+        }
+
+        .reviewer-info div span {
+            font-size: 0.75rem;
+            color: var(--accent);
+            font-weight: 800;
+        }
+
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(calc(-340px * 10));
+            }
+        }
+
+        .slider:hover {
+            animation-play-state: paused;
+        }
+
+        /* Skin Quiz Game */
+        .quiz-container {
+            background: white;
+            padding: 40px;
+            border-radius: 24px;
+            margin: 40px auto;
+            max-width: 580px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .quiz-option {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            border: 2px solid #f1f5f9;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: 600;
+            text-align: left;
+        }
+
+        .quiz-option:hover {
+            border-color: var(--accent);
+            background: var(--accent-light);
+        }
+
+        .quiz-option.selected {
+            color: white;
+        }
+
+        /* Success State Toggle Branding */
+        #mainPageContent {
+            transition: opacity 0.5s ease;
+        }
+
+        #pdfSection {
+            display: none;
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+            animation: fadeIn 0.8s ease;
+        }
+
+        /* Loading Portal Effect */
+        #glowPortal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--primary);
+            z-index: 9999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+            text-align: center;
+        }
+
+        .portal-loader {
+            width: 80px;
+            height: 80px;
+            border: 4px solid rgba(255, 255, 255, 0.1);
+            border-top: 4px solid var(--accent);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-bottom: 20px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .download-box {
+            background: var(--white);
+            padding: clamp(40px, 10vw, 80px);
+            border-radius: var(--radius-main);
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.06);
+            margin-top: 40px;
+        }
+
+        .reward-reminder {
+            background: #f0f9ff;
+            border-radius: 20px;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: left;
+            border-left: 6px solid var(--accent);
+        }
+
+        footer {
+            padding: 80px 20px;
+            text-align: center;
+            background: #ffffff;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            border-top: 1px solid #f1f5f9;
+        }
+
+        .insta-link {
+            color: var(--accent);
+            font-weight: 800;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 900px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .science-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .hero {
+                padding: 40px 20px 140px;
+            }
+        }
+
+        /* Essential Mobile Fixes (0-600px) */
+        @media (max-width: 600px) {
+            .hero-text h1 {
+                font-size: 2.2rem;
+            }
+
+            .logo {
+                letter-spacing: 0.2rem;
+                font-size: 0.9rem;
+            }
+
+            .form-wrapper {
+                margin-top: -60px;
+            }
+
+            .form-container {
+                padding: 30px 20px;
+            }
+
+            #quizOptions {
+                grid-template-columns: 1fr !important;
+            }
+
+            .quiz-container {
+                padding: 30px 15px !important;
+                margin: 20px 10px;
+            }
+
+            .ritual-section h2 {
+                font-size: 2rem;
+            }
+
+            .ritual-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .science-text h2 {
+                font-size: 1.8rem;
+            }
+
+            .science-image-box {
+                height: 280px;
+            }
+
+            .download-box h2 {
+                font-size: 2rem;
+            }
+
+            .mission-grid-mobile {
+                grid-template-columns: 1fr !important;
+            }
+
+            .testimonial-card {
+                width: 280px;
+            }
+
+            footer {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Loading Portal -->
+    <div id="glowPortal">
+        <div class="portal-loader"></div>
+        <h2 style="color: white; font-family: 'Outfit';">AUTHENTICATING ACCESS...</h2>
+        <p style="opacity: 0.6; margin-top: 10px;">Generating your personalized AuraFrost Dashboard.</p>
+    </div>
+
+    <div id="mainPageContent">
+        <section class="hero">
+            <div class="logo">HOMIXO AURAFROST</div>
+
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Beyond Just Ice.<br>The AuraFrost Ritual.</h1>
+                    <p>Experience clinical-grade cryotherapy at home with our ergonomically designed
+                        <strong>AuraFrost</strong> Ice Facial Bowl. Sculpt, soothe, and shine.
+                    </p>
+                    <div style="display: flex; gap: 20px; margin-top: 10px;">
+                        <span style="font-size: 0.8rem; font-weight: 800; color: var(--accent);">💠
+                            ANTI-IRRITATION</span>
+                        <span style="font-size: 0.8rem; font-weight: 800; color: var(--accent);">💠 MEDICAL
+                            SILICONE</span>
+                    </div>
+                </div>
+                <div class="product-preview">
+                    <img src="product.jpg" alt="Homixo AuraFrost Product" class="product-image">
+                </div>
+            </div>
+        </section>
+
+        <div class="form-wrapper" id="mainForm">
+            <div class="form-container" id="formBox">
+                <div class="vip-reward-banner" style="background: var(--primary); border: none; color: white;">
+                    <span class="vip-tag" style="background: var(--accent); color: white;">LIMITED OFFER</span>
+                    <p style="color: rgba(255,255,255,0.8);">🎁 Get the 52-Recipe Guide + Unlock your <strong>Founding
+                            Member 70% Reward</strong> on the next page.</p>
+                </div>
+
+                <h3>Download Your Masterclass</h3>
+                <p>Access <strong>52 Scientific Recipes</strong> specifically optimized for your <strong>Homixo
+                        AuraFrost</strong>.</p>
+
+                <form id="leadForm" onsubmit="event.preventDefault(); unlockGlow();">
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" id="userName" placeholder="e.g. Aditi Sharma" autocomplete="name" required>
+                    </div>
+                    <div class="input-group">
+                        <label>WhatsApp Number</label>
+                        <input type="tel" id="userPhone" placeholder="Enter 10-digit Number" pattern="[0-9]{10}"
+                            maxlength="10" inputmode="numeric" autocomplete="tel"
+                            oninput="this.value = this.value.replace(/[^0-9]/g, '');"
+                            title="Please enter exactly 10 digits" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Where did you hear about us?</label>
+                        <select id="userSource" required>
+                            <option value="" disabled selected>Select Source</option>
+                            <option value="Instagram">Instagram</option>
+                            <option value="Facebook">Facebook</option>
+                            <option value="Amazon/Flipkart">Amazon / Flipkart</option>
+                            <option value="Friend/Family">Friend / Family</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>What is your skin goal?</label>
+                        <select id="userReason" required>
+                            <option value="" disabled selected>Select Goal</option>
+                            <option value="Acne Relief">Acne / Blemish Control</option>
+                            <option value="Glow & Brightening">Instant Glow & Brightening</option>
+                            <option value="V-Shape Sculpting">Face Sculpting (V-Shape)</option>
+                            <option value="Puffiness Removal">Morning De-Puffing</option>
+                            <option value="Dark Circles">Dark Circle Correction</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Order Number (Optional)</label>
+                        <input type="text" id="userOrder" placeholder="e.g. 405-1234567-1234567" autocomplete="off">
+                    </div>
+
+                    <button type="submit" class="btn" id="submitBtn">
+                        GET MY 52-RECIPE BOOK ✨
+                    </button>
+                    <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 15px; line-height: 1.4;">
+                        🔒 <strong>Homixo Privacy Pledge:</strong> Your data is used strictly for reward activation and
+                        clinical ritual support. We value your trust and never share your details with third parties.
+                    </p>
+                </form>
+            </div>
+        </div>
+
+        <!-- THE RITUAL SECTION -->
+        <section class="ritual-section">
+            <h2 style="font-size: 2.8rem;">The 3-Step AuraFrost Ritual</h2>
+            <div class="ritual-grid">
+                <div class="ritual-step">
+                    <div class="step-num">01</div>
+                    <h3>INFUSE</h3>
+                    <p>Mix your base (Green Tea, Milk, etc.) into the bowl.</p>
+                </div>
+                <div class="ritual-step">
+                    <div class="step-num">02</div>
+                    <h3>FREEZE</h3>
+                    <p>Freeze for 6-8 hours with the honeycomb lid.</p>
+                </div>
+                <div class="ritual-step">
+                    <div class="step-num">03</div>
+                    <h3>GLOW</h3>
+                    <p>Glide over your skin for instant radiance.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPANDED SKIN QUIZ GAME -->
+        <div class="quiz-container" id="quizSection" style="max-width: 800px; padding: 60px 40px;">
+            <span class="vip-tag" style="background: var(--primary); color: white;">AURA-TEST CHALLENGE</span>
+            <h2 style="font-size: 2.5rem; margin-top: 15px;">Unlock Your Genetic Glow & Secret Rewards</h2>
+            <p style="color: var(--text-muted); margin-bottom: 30px;">Answer 6 quick questions to discover your clinical
+                ritual and unlock a hidden bonus.</p>
+
+            <div id="quizCard"
+                style="background: #f8fafc; padding: 40px; border-radius: 30px; border: 1px solid #e2e8f0;">
+                <div id="quizProgress"
+                    style="width: 100%; height: 6px; background: #e2e8f0; border-radius: 10px; margin-bottom: 30px; position: relative; overflow: hidden;">
+                    <div id="progressBar"
+                        style="width: 16%; height: 100%; background: var(--accent); transition: 0.5s;">
+                    </div>
+                </div>
+
+                <p id="quizQuestion" style="font-weight: 800; font-size: 1.4rem; margin-bottom: 25px;">1. What is your
+                    primary skin goal?</p>
+                <div id="quizOptions" style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="quiz-option" onclick="handleQuiz(1, 'Acne')">🚫 Control Acne</div>
+                    <div class="quiz-option" onclick="handleQuiz(1, 'Glow')">✨ Instant Glow</div>
+                    <div class="quiz-option" onclick="handleQuiz(1, 'Sculpt')">📐 V-Shape Sculpt</div>
+                    <div class="quiz-option" onclick="handleQuiz(1, 'Puff')">💧 De-puff Eyes</div>
+                </div>
+                <div id="quizResult" style="display:none; animation: fadeIn 0.8s ease;">
+                    <div style="font-size: 4rem; margin-bottom: 20px;">🏆</div>
+                    <h3 style="color: var(--accent); font-size: 2rem;">ANALYSIS COMPLETE!</h3>
+                    <p id="resultText"
+                        style="margin: 20px 0; font-size: 1.1rem; line-height: 1.5; color: var(--primary); font-weight: 600;">
+                    </p>
+                    <div
+                        style="background: var(--gold-bg); padding: 20px; border-radius: 15px; border: 2px dashed #facc15; margin: 20px 0;">
+                        <p style="color: var(--gold-text); font-weight: 800;">🎁 UNLOCKED: 5-STAR FOUNDING MEMBER STATUS
+                        </p>
+                    </div>
+                    <button class="btn" onclick="scrollToForm()">CLAIM REWARDS & GUIDE ✨</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- SCIENCE DEEP DIVE -->
+        <section class="science-deep-dive">
+            <div class="science-container">
+                <div class="science-text">
+                    <h2>The Dermal Science</h2>
+                    <p>When our proprietary medical silicone transmits the precise -5°C temperature to your skin, it
+                        triggers <strong>Vasoconstriction</strong> followed by nutrient-rich blood flow.</p>
+                    <div
+                        style="background: white; padding: 25px; border-radius: 20px; border-left: 6px solid var(--accent);">
+                        <p style="font-size: 0.95rem; margin: 0;"><strong>PRO TIP:</strong> Use the coffee recipe for
+                            immediate morning drainage.</p>
+                    </div>
+                </div>
+                <div class="science-image-box">
+                    <div>
+                        <span style="font-size: 5rem;">❄️</span>
+                        <p>CLINICAL GRADE</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KEY BENEFITS SECTION -->
+        <section class="features">
+            <div class="card">
+                <span class="card-icon">🧪</span>
+                <h3>Crystal-Tech</h3>
+                <p>Rounded ice crystals that won't scratch or micro-cut your skin.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">🧬</span>
+                <h3>Cryo-Contouring</h3>
+                <p>Fits under eyes and along the jaw perfectly for lymphatic drainage.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">🌿</span>
+                <h3>Medical Grade</h3>
+                <p>100% thick, soft silicone. BPA-free and built to last.</p>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS (INFINITE SLIDER) -->
+        <section class="testimonials">
+            <h2>What Our Community Says</h2>
+            <div class="slider">
+                <!-- Review 1 -->
+                <div class="testimonial-card">
+                    <span class="stars">★★★★★</span>
+                    <p>"The AuraFrost is a lifesaver for my morning puffiness. It's so much better than generic
+                        rollers!"
+                    </p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Aditi S.</h4>
+                            <span>Mumbai, IN</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="testimonial-card">
+                    <span class="stars">★★★★★</span>
+                    <p>"The 52-recipe book is incredible. I tried the Green Tea extraction and my acne cleared up in
+                        days."
+                    </p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Rahul K.</h4>
+                            <span>Delhi, IN</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="testimonial-card">
+                    <span class="stars">★★★★★</span>
+                    <p>"Finally a tool that doesn't leak in the freezer. Medical grade silicone makes a huge
+                        difference."
+                    </p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Sneha P.</h4>
+                            <span>Bangalore, IN</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 4 -->
+                <div class="testimonial-card">
+                    <span class="stars">★★★★★</span>
+                    <p>"I used the Coffee recipe for lymphatic drainage. The results were instant. My jawline looks
+                        snatched!"</p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Riya G.</h4>
+                            <span>Chandigarh, IN</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 5 -->
+                <div class="testimonial-card">
+                    <span class="stars">★★★★★</span>
+                    <p>"Best purchase of 2026. The 70% off coupon for the next product is such a great bonus."</p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Megha J.</h4>
+                            <span>Ahmedabad, IN</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 6 -->
+                <div class="testimonial-card">
+                    <span class="stars">★★★★★</span>
+                    <p>"The scientific reasons behind each recipe really help. It's not just a trend, it's real
+                        science."
+                    </p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Vikram L.</h4>
+                            <span>Pune, IN</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 7 -->
+                <div class="testimonial-card">
+                    <span class="stars">★★★★★</span>
+                    <p>"I've recommended this to all my friends. The Saffron recipe is pure luxury for the skin."</p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Anjali R.</h4>
+                            <span>Hyderabad, IN</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 8 -->
+                <div class="testimonial-card">
+                    <span class="stars">★★★★★</span>
+                    <p>"Durable and stylish. It fits perfectly in my hand and reaches every corner of my face."</p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Karan V.</h4>
+                            <span>Lucknow, IN</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 9 -->
+                <div class="testimonial-card">
+                    <span class="stars">★★★★★</span>
+                    <p>"No more messy ice cubes! This is the professional way to do ice facials at home."</p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Neha M.</h4>
+                            <span>Kolkata, IN</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 10 -->
+                <div class="testimonial-card">
+                    <span class="stars">★★★★★</span>
+                    <p>"I love following @homixolifestyle for new tips. This community is so supportive!"</p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Sanya D.</h4>
+                            <span>Jaipur, IN</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Duplicate for Seamless Loop -->
+                <div class="testimonial-card"><span class="stars">★★★★★</span>
+                    <p>"The AuraFrost is a lifesaver for my morning puffiness. It's so much better than generic
+                        rollers!"
+                    </p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Aditi S.</h4><span>Mumbai, IN</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card"><span class="stars">★★★★★</span>
+                    <p>"The 52-recipe book is incredible. I tried the Green Tea extraction and my acne cleared up in
+                        days."
+                    </p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Rahul K.</h4><span>Delhi, IN</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card"><span class="stars">★★★★★</span>
+                    <p>"Finally a tool that doesn't leak in the freezer. Medical grade silicone makes a huge
+                        difference."
+                    </p>
+                    <div class="reviewer-info">
+                        <div>
+                            <h4>Sneha P.</h4><span>Bangalore, IN</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- SUCCESS STATE DASHBOARD -->
+    <div id="pdfSection" style="background: white;">
+        <div class="download-box" style="margin-top: 0; box-shadow: none;">
+            <!-- Progress Tracker -->
+            <div style="display: flex; justify-content: space-between; max-width: 400px; margin: 0 auto 40px;">
+                <div style="text-align: center;">
+                    <div
+                        style="width: 40px; height: 40px; border-radius: 50%; background: #22c55e; color: white; display: flex; align-items: center; justify-content: center; margin: 0 auto 8px;">
+                        ✓</div>
+                    <span style="font-size: 0.7rem; font-weight: 800; opacity: 0.6;">SIGN UP</span>
+                </div>
+                <div style="flex: 1; height: 2px; background: #22c55e; margin-top: 20px;"></div>
+                <div style="text-align: center;">
+                    <div
+                        style="width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: white; display: flex; align-items: center; justify-content: center; margin: 0 auto 8px;">
+                        2</div>
+                    <span style="font-size: 0.7rem; font-weight: 800; color: var(--accent);">REWARDS</span>
+                </div>
+                <div style="flex: 1; height: 2px; background: #e2e8f0; margin-top: 20px;"></div>
+                <div style="text-align: center;">
+                    <div
+                        style="width: 40px; height: 40px; border-radius: 50%; background: #e2e8f0; color: #94a3b8; display: flex; align-items: center; justify-content: center; margin: 0 auto 8px;">
+                        3</div>
+                    <span style="font-size: 0.7rem; font-weight: 800; opacity: 0.4;">GLOW</span>
+                </div>
+            </div>
+
+            <h2 style="font-size: 3rem; margin-bottom: 1rem; line-height: 1;">Mission Active!</h2>
+            <p style="color: var(--text-muted); font-size: 1.15rem; margin-bottom: 30px;">Download your secrets below &
+                complete your <strong>Founding Member Mission</strong>.</p>
+
+            <a href="glow_up_guide.html" target="_blank" class="btn">
+                🔥 OPEN 52-RECIPE MASTERCLASS
+            </a>
+
+            <!-- REWARD ACTIVATION CARD -->
+            <div
+                style="margin-top: 60px; padding: 40px; background: var(--gold-bg); border-radius: 30px; border: 2px dashed #facc15; text-align: center;">
+                <span class="vip-tag">FOUNDING MEMBER MISSION</span>
+                <h3 style="font-size: 2.2rem; color: var(--gold-text); margin-top: 10px;">Claim Your 70% OFF Coupon</h3>
+                <p style="color: var(--gold-text); opacity: 0.8; margin-bottom: 30px;">Complete your mission below to
+                    activate your exclusive rewards.</p>
+
+                <div class="mission-grid-mobile"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; text-align: left;">
+                    <div
+                        style="background: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.05);">
+                        <span
+                            style="font-weight: 800; color: var(--accent); font-size: 0.8rem; display: block; margin-bottom: 10px;">STEP
+                            01. REVIEW</span>
+                        <p style="font-size: 0.9rem; color: var(--primary); line-height: 1.4;">Post a <strong>5-Star
+                                Review</strong> on Amazon/Flipkart with a photo of your AuraFrost bowl.</p>
+                    </div>
+                    <div
+                        style="background: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.05);">
+                        <span
+                            style="font-weight: 800; color: var(--accent); font-size: 0.8rem; display: block; margin-bottom: 10px;">STEP
+                            02. FOLLOW</span>
+                        <p style="font-size: 0.9rem; color: var(--primary); line-height: 1.4;">Follow
+                            <strong>@homixolifestyle</strong> on Instagram to catch clinical tips & new rituals.</p>
+                    </div>
+                    <div
+                        style="background: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.05);">
+                        <span
+                            style="font-weight: 800; color: var(--accent); font-size: 0.8rem; display: block; margin-bottom: 10px;">STEP
+                            03. SCREENSHOT</span>
+                        <p style="font-size: 0.9rem; color: var(--primary); line-height: 1.4;">Take a screenshot of your
+                            review and your 'Following' status to show us on WhatsApp.</p>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/919429609789?text=Hello%20Homixo%21%20I%20want%20to%20become%20a%20Founding%20Member.%20I%20have%20completed%20the%20review%20and%20followed%20the%20page.%20Here%20are%20my%20screenshots%21"
+                    target="_blank" class="btn"
+                    style="margin-top: 40px; background: #22c55e; box-shadow: 0 10px 25px rgba(34, 197, 94, 0.4);">
+                    ❇️ BECOME A FOUNDING MEMBER (SEND SS)
+                </a>
+
+                <div style="margin-top: 40px; padding-top: 30px; border-top: 1px solid rgba(133, 77, 14, 0.1);">
+                    <h4 style="color: var(--gold-text); margin-bottom: 20px; font-size: 1.2rem;">✨ Your Founding Member
+                        Benefits:</h4>
+                    <div
+                        style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; text-align: left; max-width: 500px; margin: 0 auto;">
+                        <div style="font-size: 0.85rem; color: var(--gold-text);">✅ FLAT 70% OFF Forever</div>
+                        <div style="font-size: 0.85rem; color: var(--gold-text);">✅ Free New Launch Samples</div>
+                        <div style="font-size: 0.85rem; color: var(--gold-text);">✅ Instagram Shoutouts</div>
+                        <div style="font-size: 0.85rem; color: var(--gold-text);">✅ Direct Expert Support</div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="glow_up_guide.html" download="AuraFrost_Masterclass.html" class="btn btn-outline"
+                style="margin-top: 40px; background: #f1f5f9; color: var(--primary); border: none;">
+                📥 DOWNLOAD OFFLINE VERSION (.HTML)
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 HOMIXO AURAFROST LUXURY WELLNESS.</p>
+        <a href="https://instagram.com/homixolifestyle" class="insta-link">@homixolifestyle</a>
+    </footer>
+
+    <script>
+        // EXPANDED QUIZ LOGIC
+        const quizData = [
+            {
+                q: "1. What is your primary skin concern?",
+                o: ["Acne & Blemishes", "Dull & Tired Skin", "Morning Puffiness", "Loss of Elasticity"]
+            },
+            {
+                q: "2. How would you describe your skin type?",
+                o: ["Oily / Acne Prone", "Dry / Flaky", "Sensitive / Reactive", "Combination"]
+            },
+            {
+                q: "3. How much time do you have in the morning?",
+                o: ["Under 2 Minutes", "5-10 Minutes", "I'm always rushing!", "I love a long ritual"]
+            },
+            {
+                q: "4. What is your favorite natural ingredient?",
+                o: ["Green Tea / Aloe", "Milk / Honey", "Coffee / Saffron", "Rose Water"]
+            },
+            {
+                q: "5. Do you struggle with dark circles?",
+                o: ["Yes, every day", "Only when tired", "Not really", "Sometimes"]
+            },
+            {
+                q: "6. Are you ready for clinical-grade results?",
+                o: ["YES, definitely!", "I'm curious", "Show me the magic", "Let's go!"]
+            }
+        ];
+
+        let currentQ = 0;
+        let answers = [];
+
+        function handleQuiz(step, choice) {
+            answers.push(choice);
+            currentQ++;
+
+            if (currentQ < quizData.length) {
+                updateQuestion();
+            } else {
+                showResult();
+            }
+        }
+
+        function updateQuestion() {
+            const qObj = quizData[currentQ];
+            const pBar = document.getElementById('progressBar');
+            const qTitle = document.getElementById('quizQuestion');
+            const qOptions = document.getElementById('quizOptions');
+
+            pBar.style.width = ((currentQ + 1) / quizData.length * 100) + "%";
+            qTitle.innerText = qObj.q;
+
+            qOptions.innerHTML = qObj.o.map(opt =>
+                `<div class="quiz-option" onclick="handleQuiz(${currentQ + 1}, '${opt}')">${opt}</div>`
+            ).join('');
+        }
+
+        function showResult() {
+            document.getElementById('quizQuestion').style.display = 'none';
+            document.getElementById('quizOptions').style.display = 'none';
+            document.getElementById('quizProgress').style.display = 'none';
+
+            const result = document.getElementById('quizResult');
+            const resultText = document.getElementById('resultText');
+            result.style.display = 'block';
+
+            resultText.innerHTML = `Your profile shows <strong>High Thermal Receptivity</strong>. <br><br>We recommend the <strong>'Aura-Gold Saffron Ritual'</strong>. This unique combination will target your specific goals while repairing your dermal barrier.`;
+        }
+
+        function scrollToForm() {
+            document.getElementById('mainForm').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function unlockGlow() {
+            const name = document.getElementById('userName').value;
+            const phone = document.getElementById('userPhone').value;
+            const source = document.getElementById('userSource').value;
+            const reason = document.getElementById('userReason').value;
+            const orderId = document.getElementById('userOrder').value || "N/A";
+
+            if (!name || !phone || !source || !reason) {
+                alert("Please fill all fields to unlock your guide.");
+                return;
+            }
+
+            if (phone.length !== 10) {
+                alert("Please enter a valid 10-digit WhatsApp number.");
+                return;
+            }
+
+            // 1. Show Portal IMMEDIATELY for zero-latency feedback
+            const portal = document.getElementById('glowPortal');
+            portal.style.display = 'flex';
+
+            // 2. Start Success Transition Timer (Parallel to Fetch)
+            const transitionTimer = setTimeout(() => {
+                document.getElementById('mainPageContent').style.display = 'none';
+                document.getElementById('pdfSection').style.display = 'block';
+                portal.style.display = 'none';
+                document.body.style.background = 'white';
+                window.scrollTo({ top: 0, behavior: 'instant' });
+            }, 2500);
+
+            // 3. Sync Data with Google Sheets in background
+            const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxnbVuIy_eAWj_aTruoQ-v2xibkbKXxtwRpqqhCwLj5uj4UQTL_Ww8w-BaQWYiULtMQ/exec';
+
+            fetch(SCRIPT_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                cache: 'no-cache',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ name, phone, source, reason, orderId })
+            }).catch(err => console.error("Sheet Sync Error:", err));
+        }
+
+    </script>
+</body>
+
+</html>
